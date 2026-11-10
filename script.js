@@ -64,8 +64,12 @@ if (menuTrack && previousMenuButton && nextMenuButton && menuCount) {
   };
 
   const showMenuSlide = (index) => {
+    const slide = menuSlides[index];
+    const trackBounds = menuTrack.getBoundingClientRect();
+    const slideBounds = slide.getBoundingClientRect();
+
     menuTrack.scrollTo({
-      left: index * menuTrack.clientWidth,
+      left: menuTrack.scrollLeft + slideBounds.left - trackBounds.left,
       behavior: reducedMotion.matches ? "auto" : "smooth",
     });
   };

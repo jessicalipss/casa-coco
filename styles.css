@@ -423,7 +423,9 @@ img {
 }
 
 .menu-track {
+  --menu-slide-gap: clamp(1.25rem, 4vw, 2rem);
   display: flex;
+  gap: var(--menu-slide-gap);
   flex: 1;
   min-width: 0;
   overflow-x: auto;
@@ -433,13 +435,20 @@ img {
   scrollbar-width: none;
 }
 
+.menu-track::after {
+  flex: 0 0 var(--menu-slide-gap);
+  content: "";
+}
+
 .menu-track::-webkit-scrollbar {
   display: none;
 }
 
 .menu-slide {
-  min-width: 100%;
-  flex: 0 0 100%;
+  min-width: calc(100% - var(--menu-slide-gap));
+  flex: 0 0 calc(100% - var(--menu-slide-gap));
+  padding-inline: 0.5rem;
+  overflow: hidden;
   scroll-snap-align: start;
   scroll-snap-stop: always;
 }
