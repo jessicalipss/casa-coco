@@ -812,11 +812,17 @@ img {
 }
 
 .reservation-section {
+  position: relative;
+  isolation: isolate;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
   align-items: stretch;
   min-height: 100svh;
   background-color: var(--brown);
+}
+
+.reservation-section::before {
+  z-index: -1;
 }
 
 .reservation-section > * {
@@ -832,7 +838,7 @@ img {
   gap: clamp(1rem, 2.5vh, 2rem);
   padding: clamp(2rem, 4vw, 4rem);
   color: var(--cream);
-  background-color: var(--brown);
+  background-color: transparent;
 }
 
 .reservation-bar {
@@ -1006,9 +1012,9 @@ img {
   min-width: 0;
   min-height: 100svh;
   align-items: stretch;
-  padding: clamp(2rem, 4vw, 4rem) clamp(2rem, 4vw, 4rem) clamp(2rem, 4vw, 4rem) 0;
+  padding: clamp(2rem, 4vw, 4rem);
   color: var(--blue);
-  background-color: var(--brown);
+  background-color: transparent;
 }
 
 .location-map {
@@ -1361,7 +1367,7 @@ img {
     min-height: 55svh;
     grid-template-columns: 1fr;
     align-content: center;
-    padding: 0 var(--page-gutter) 2rem;
+    padding: 2rem var(--page-gutter);
   }
 
   .location-map {

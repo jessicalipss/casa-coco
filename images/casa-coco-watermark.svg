@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="120" height="48" viewBox="0 0 120 48">
   <g fill="#422516" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1" opacity=".18" text-anchor="middle">
-    <path d="M119.5 0v48" fill="none" stroke="#422516" stroke-opacity=".14"/>
     <text x="60" y="18">CASA</text>
     <text x="60" y="36">COCO</text>
   </g>

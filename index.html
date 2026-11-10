@@ -77,7 +77,6 @@
               <button class="menu-arrow menu-previous" type="button" aria-label="Previous menu page" disabled>←</button>
               <span class="menu-count" aria-live="polite">01 / 02</span>
               <button class="menu-arrow menu-next" type="button" aria-label="Next menu page">→</button>
-              <a class="menu-gallery-link" href="#gallery">See the gallery <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
@@ -137,8 +136,8 @@
         </div>
       </section>
 
-      <section class="reservation-section" id="reservation" aria-labelledby="reservation-title">
-        <div class="reservation-panel watermarked watermark-dark watermark-2">
+      <section class="reservation-section watermarked watermark-dark watermark-2" id="reservation" aria-labelledby="reservation-title">
+        <div class="reservation-panel">
           <div class="reservation-bar">
             <a class="reservation-action" href="tel:+35726457280">
               <span>Reservations</span>
@@ -179,6 +178,7 @@
             </div>
             <div class="review-footer">
               <div class="review-controls" aria-label="Review slides">
+                <button class="review-arrow review-previous" type="button" aria-label="Show previous review">←</button>
                 <span class="review-count" aria-live="polite">01 / 03</span>
                 <button class="review-arrow review-next" type="button" aria-label="Show next review">→</button>
               </div>
@@ -191,7 +191,7 @@
             <a href="https://maps.google.com/?q=Sea+Salt+Corner+1+Paphos+Cyprus" target="_blank" rel="noreferrer">Get directions <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="location-panel watermarked watermark-2" aria-label="Casa Coco location map">
+        <div class="location-panel" aria-label="Casa Coco location map">
           <a class="location-map" href="https://maps.google.com/?q=Sea+Salt+Corner+1+Paphos+Cyprus" target="_blank" rel="noreferrer" aria-label="Open map directions to Casa Coco in Paphos">
             <svg viewBox="0 0 600 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
               <rect width="600" height="360" fill="#fff9e6"/>
@@ -216,7 +216,7 @@
       <p class="gallery-lightbox-caption"></p>
     </dialog>
 
-    <footer class="site-footer watermarked watermark-2">
+    <footer class="site-footer">
       <div class="footer-brand">
         <a class="wordmark footer-mark" href="#home">CASA<br>COCO<span>®</span></a>
         <p>Good days, golden hours,<br>and the sea in between.</p>

@@ -3,6 +3,7 @@ const previousMenuButton = document.querySelector(".menu-previous");
 const nextMenuButton = document.querySelector(".menu-next");
 const menuCount = document.querySelector(".menu-count");
 const reviewTrack = document.querySelector("#review-track");
+const previousReviewButton = document.querySelector(".review-previous");
 const nextReviewButton = document.querySelector(".review-next");
 const reviewCount = document.querySelector(".review-count");
 const galleryLightbox = document.querySelector("#gallery-lightbox");
@@ -85,7 +86,7 @@ if (menuTrack && previousMenuButton && nextMenuButton && menuCount) {
   updateMenuControls();
 }
 
-if (reviewTrack && nextReviewButton && reviewCount) {
+if (reviewTrack && previousReviewButton && nextReviewButton && reviewCount) {
   const reviewSlides = [...reviewTrack.querySelectorAll(".review-slide")];
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const autoplayDelay = 6000;
@@ -117,6 +118,12 @@ if (reviewTrack && nextReviewButton && reviewCount) {
       autoplayTimer = window.setInterval(advanceReview, autoplayDelay);
     }
   };
+
+  previousReviewButton.addEventListener("click", () => {
+    const activeIndex = Math.round(reviewTrack.scrollLeft / reviewTrack.clientWidth);
+    showReview(activeIndex - 1);
+    startAutoplay();
+  });
 
   nextReviewButton.addEventListener("click", () => {
     advanceReview();
